@@ -1,1 +1,1 @@
-# lab 3 of advanced python
+# class 3 of advanced python.
